@@ -1,5 +1,5 @@
-↓
+# klinh >3<
 
-tui lên đây cũng không có ý toxic riêng ai hay j cả tui chỉ muốn nói trước để tránh những trường hợp vu khống copy về sau , tui chỉ muốn nói là tui kco rảnh để đi copy ai hay tự nhận style người khác là của mình đâu ạh 🤷🏿‍♀️ tui có não suy nghĩ biết tự làm skin tự phối màu được cũng như bao ngkhac chứ k như mấy con đ có não thiếu ý thức chụp lén ảnh ngkhac đâu . Nói tui copy thì đưa bằng chứng ra r hẳng nói chứ mb chỉa c mõm chó vào nói dùm ai mượn v? bảng màu có chút xíu trùng màu cũng tố ngkhac copy , màu bản quyền của mb à? mb có hiểu định nghĩa copy k v .
+mih lên đây cũng không có ý toxic riêng ai hay j cả tui muốn nói trước để tránh những trường hợp vu khống copy mih và bb của mih . Mih kco rảnh tgian để đi copy ai hay tự nhận style người khác là của mih đâu ạh🤷🏿‍♀️ và mih cũng lớn rồi mih có não suy nghĩ , biết tự làm skin tự phối màu được chứ k như mấy con đ có não thiếu ý thức chụp lén ảnh ngkhac r copy đâu ạh . Nói mih và bb mih copy thì đưa bằng chứng ra r hẳng nói chứ đừng chỉa c mõm vào nói hộ dù kbiet đúng hay sai . Khi nào giống skin từ màu đến phụ kiện na ná nhau thì hẳng nói ngkhac copy nhé , tố ngkhac copy dù chỉ giống một chút về màu thì mih nghĩ não của b vứt cho chos nó ăn đc r ạh 
 
-tui cũng k chấp vài con ngựa làm j đâu ạ , tính tui nó ích kỷ v đó ai ghét thì cứ block thẳng , tui k ép mb theo ý của tui r khó chịu :)))
+mih cũng k chấp vài con ngựa làm j đâu ạ , tính tui nó ích kỷ v đó ai ghét thì cứ block thẳng , mih k ép b theo ý của mih r khó chịu và cảm thấy k thoải mái . Mih chỉ muốn nói vậy trước nhưng nếu còn trường hợp vu khống bb của mih hay mih thì mih sẽ dán c skin và github của b lên đây và nếu thic thì cứ chửi mih cũng đ qtam b chửi mih ntn đâu .
